@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stride-k"
+version = "0.1.0"
+description = "Stride-k subsampling: train-free audio token reduction for Whisper encoders"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "transformers>=4.43"]
+
+[tool.setuptools]
+packages = ["stride_k"]
